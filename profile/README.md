@@ -1,3 +1,10 @@
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/sidequest-labs-studio/.github/main/assets/sidequest-labs-horizontal.png"
+       alt="SideQuest Labs"
+       width="480">
+</p>
+
 # SideQuest Labs
 
 ### Independent Product & Technology Lab
