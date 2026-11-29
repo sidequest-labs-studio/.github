@@ -49,7 +49,7 @@ Ideas matter. So does the ability to distinguish what deserves our attention in 
 
 **[RareRead](https://rareread.in/)** — Curated reading. Finding what's worth reading in an age of abundant writing. One rare read, every week.
 
-**[Slowseeing](https://slowseeing.substack.com/)** — Original essays and long-form reflections on technology, systems, culture and the world around us.
+**[Slowseeing](https://slowseeing.in/)** — Original essays and long-form reflections on technology, systems, culture and the world around us.
 
 
 ## How We Build
