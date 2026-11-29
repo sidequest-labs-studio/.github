@@ -42,7 +42,7 @@ Ideas matter. So does the ability to distinguish what deserves our attention in 
 
 **[RareRead](https://rareread.in/)** — Curated reading. Finding what's worth reading in an age of abundant writing. One rare read, every week.
 
-**[Essays in Slowseeing](https://slowseeing.substack.com/)** — Original essays and long-form reflections on technology, systems, culture and the world around us.
+**[Slowseeing](https://slowseeing.substack.com/)** — Original essays and long-form reflections on technology, systems, culture and the world around us.
 
 
 ## How We Build
@@ -67,12 +67,14 @@ Writer · Tinkerer · Technologist · Runner
 SideQuest Labs is an independent initiative founded and led by Samir Pandit.
 
 
+
 ## Explore
 
 - [SideQuest Labs](https://samirpandit.in/sidequest-labs/)
+- [SideQuests](https://samirpandit.in/side-quests)
 - [Personal Website — Samir Pandit](https://samirpandit.in/)
 - [RareRead](https://rareread.in/)
-- [Essays in Slowseeing](https://slowseeing.substack.com/)
+- [Slowseeing](https://slowseeing.substack.com/)
 
 ---
 
