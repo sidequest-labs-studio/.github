@@ -81,7 +81,7 @@ SideQuest Labs is an independent initiative founded and led by Samir Pandit.
 - [SideQuests](https://samirpandit.in/side-quests)
 - [Personal Website — Samir Pandit](https://samirpandit.in/)
 - [RareRead](https://rareread.in/)
-- [Slowseeing](https://slowseeing.substack.com/)
+- [Slowseeing](https://slowseeing.in/)
 
 ---
 
