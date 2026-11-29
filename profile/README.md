@@ -30,7 +30,7 @@ We design, develop and operate independent software products that address practi
 | [Capital Compass](https://capital-compass.samirpandit.in/) | Personal financial intelligence and decision support |
 | [Tax Companion](https://tax.samirpandit.in/) | Tax planning and decision support |
 | [Retirement Compass](https://retirement.samirpandit.in/) | Household retirement planning |
-| [Personal Financial Intelligence](https://persnal-financial-intelligence.samirpandit.in) | Personal finance tracking and analytics |
+| [Personal Financial Intelligence](https://personal-financial-intelligence.samirpandit.in) | Personal finance tracking and analytics |
 | [Talent Compass](https://talent-compass.samirpandit.in/) | Recruitment and structured candidate assessment |
 | [Learning Compass](https://learning-compass.samirpandit.in) | Learning and knowledge exploration |
 
@@ -71,18 +71,15 @@ Our principles:
 
 Writer · Tinkerer · Technologist · Runner
 
-SideQuest Labs is an independent initiative founded and led by Samir Pandit.
+
 
 
 
 ## Explore
 
-- [SideQuest Labs](https://samirpandit.in/sidequest-labs/)
 - [SideQuests](https://samirpandit.in/side-quests)
 - [Personal Website — Samir Pandit](https://samirpandit.in/)
-- [RareRead](https://rareread.in/)
-- [Slowseeing](https://slowseeing.in/)
-
+  
 ---
 
 *SideQuest Labs — Independent Product & Technology Lab.*
