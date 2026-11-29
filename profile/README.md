@@ -23,9 +23,9 @@ We design, develop and operate independent software products that address practi
 | [Capital Compass](https://capital-compass.samirpandit.in/) | Personal financial intelligence and decision support |
 | [Tax Companion](https://tax.samirpandit.in/) | Tax planning and decision support |
 | [Retirement Compass](https://retirement.samirpandit.in/) | Household retirement planning |
-| Personal Financial Intelligence | Personal finance tracking and analytics |
+| [Personal Financial Intelligence](https://persnal-financial-intelligence.samirpandit.in) | Personal finance tracking and analytics |
 | [Talent Compass](https://talent-compass.samirpandit.in/) | Recruitment and structured candidate assessment |
-| Learning Compass | Learning and knowledge exploration |
+| [Learning Compass](https://learning-compass.samirpandit.in) | Learning and knowledge exploration |
 
 ### 2. Research — Data & Intelligence
 
