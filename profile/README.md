@@ -27,11 +27,12 @@ We design, develop and operate independent software products that address practi
 | [Talent Compass](https://talent-compass.samirpandit.in/) | Recruitment and structured candidate assessment |
 | [Learning Compass](https://learning-compass.samirpandit.in) | Learning and knowledge exploration |
 
-### 2. Research — Data & Intelligence
+
+## 2. Research — Data & Intelligence
 
 We explore data, quantitative methods and emerging technologies to understand complex systems and develop practical intelligence.
 
-**Universal Intelligence** — Quantitative research, market intelligence and systematic experimentation.
+**[Universal Intelligence](https://samirpandit.in/quant/)** — Quantitative research, market intelligence and systematic experimentation.
 
 Our research also explores data engineering, applied AI, financial systems and the architecture of intelligent applications.
 
