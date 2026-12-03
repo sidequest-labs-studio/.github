@@ -17,6 +17,12 @@ It is a space for building independent products, experimenting with emerging tec
 
 We believe building a product involves considerably more than writing code. It requires understanding problems, designing systems, making architectural choices, managing complexity and taking responsibility for what gets built.
 
+## The SideQuest Labs Framework — how we work
+
+Our approach to designing, building and operating independent products, grounded in practical engineering and disciplined execution.
+
+Explore the Framework →
+
 ## What We Do
 
 Our work spans three interconnected areas.
