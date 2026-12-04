@@ -15,15 +15,15 @@ SideQuest Labs is an independent product and technology lab founded by Samir Pan
 
 It is a space for building independent products, experimenting with emerging technologies, conducting research and exploring ideas at the intersection of technology, data, artificial intelligence, finance and society.
 
-We believe building a product involves considerably more than writing code. It requires understanding problems, designing systems, making architectural choices, managing complexity and taking responsibility for what gets built.
+I believe building a product involves considerably more than writing code. It requires understanding problems, designing systems, making architectural choices, managing complexity and taking responsibility for what gets built.
 
 ### The SideQuest Labs Framework
 
-Our approach to designing, building and operating independent products, grounded in practical engineering and disciplined execution.
+My approach to designing, building and operating independent products, grounded in practical engineering and disciplined execution.
 
 [Explore the Framework →](https://samirpandit.in/side-quests/portfolio-operations-governance/)
 
-## What We Do
+## What I Do
 
 My work spans three interconnected areas.
 
@@ -60,9 +60,9 @@ Ideas matter. So does the ability to distinguish what deserves our attention in 
 
 ## How We Build
 
-We favour practical experimentation, thoughtful architecture and working systems over presentations and promises.
+I favour practical experimentation, thoughtful architecture and working systems over presentations and promises.
 
-Our principles:
+My principles:
 
 - Problem-first product thinking.
 - Deliberate technology and architectural choices.
