@@ -25,11 +25,11 @@ Our approach to designing, building and operating independent products, grounded
 
 ## What We Do
 
-Our work spans three interconnected areas.
+My work spans three interconnected areas.
 
 ### 1. Build — Products & Applications
 
-We design, develop and operate independent software products that address practical problems.
+I design, develop and operate independent software products that address practical problems.
 
 | Project | Focus |
 |---|---|
@@ -43,11 +43,11 @@ We design, develop and operate independent software products that address practi
 
 ## 2. Research — Data & Intelligence
 
-We explore data, quantitative methods and emerging technologies to understand complex systems and develop practical intelligence.
+I explore data, quantitative methods and emerging technologies to understand complex systems and develop practical intelligence.
 
 **[Universal Intelligence](https://samirpandit.in/quant/)** — Quantitative research, market intelligence and systematic experimentation.
 
-Our research also explores data engineering, applied AI, financial systems and the architecture of intelligent applications.
+My research also explores data engineering, applied AI, financial systems and the architecture of intelligent applications.
 
 ## 3. Think — Reading & Writing
 
