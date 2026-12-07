@@ -39,6 +39,8 @@ I design, develop and operate independent software products that address practic
 | [Personal Financial Intelligence](https://personal-financial-intelligence.samirpandit.in) | Personal finance tracking and analytics |
 | [Talent Compass](https://talent-compass.samirpandit.in/) | Recruitment and structured candidate assessment |
 | [Learning Compass](https://learning-compass.samirpandit.in) | Learning and knowledge exploration |
+| [Portfolio Operations](https://portfolio-operations.samirpandit.in) | Sidequest Labs application portfolio management and governance |
+
 
 
 ## 2. Research — Data & Intelligence
